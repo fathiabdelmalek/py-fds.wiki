@@ -11,6 +11,7 @@ Simple implementaion of data structures __(DS)__ for python
 - sorted linked list
 - stack
 - queue
+- binary search tree
 
 ## Classes
 
@@ -19,6 +20,7 @@ Simple implementaion of data structures __(DS)__ for python
 - `SList` // sorted linked list
 - `Stack` // stack
 - `Queue` // queue
+-BST // binary search tree
 
 ## How to utilise it
 
